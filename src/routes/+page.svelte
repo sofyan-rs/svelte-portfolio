@@ -72,7 +72,7 @@
 >
 	<Sidebar />
 
-	<main class="flex max-w-7xl flex-1 flex-col bg-[#0a0a0b] p-6 md:p-10">
+	<main class="mx-auto flex w-full max-w-7xl flex-1 flex-col bg-[#0a0a0b] p-6 md:p-10">
 		<!-- Header -->
 		<div
 			use:reveal
