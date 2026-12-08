@@ -25,8 +25,8 @@ export const projects: IProject[] = [
 		type: 'Mobile Application',
 		description: 'The Android version of Dotnote for writing and editing markdown notes on the go.',
 		image: 'dotnote-android.webp',
-		link: 'https://github.com/sofyan-rs/dotnote/releases/latest',
-		git: 'https://github.com/sofyan-rs/dotnote',
+		link: 'https://github.com/sofyan-rs/dotnote-android/releases/latest',
+		git: 'https://github.com/sofyan-rs/dotnote-android',
 		techUsed: ['Kotlin', 'Jetpack Compose']
 	},
 	{
